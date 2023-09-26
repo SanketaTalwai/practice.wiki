@@ -3,10 +3,5 @@
 |----|----|----|----|
 |1|SANKETA|B|
 |2|MAHANTESH|B|
-
-
-
-
-
 ## HEADING
 ### SUB HEADING
